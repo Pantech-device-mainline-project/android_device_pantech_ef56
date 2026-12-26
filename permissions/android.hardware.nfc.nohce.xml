@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The stack of the PN544 has no host card emulation, unlike the PN547 of the
+     common tree -->
+<permissions>
+    <unavailable-feature name="android.hardware.nfc.hce" />
+</permissions>

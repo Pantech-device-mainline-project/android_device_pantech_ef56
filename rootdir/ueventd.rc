@@ -1,0 +1,2 @@
+# NFC: the PN544, opened by the NFC app
+/dev/pn544                0660   nfc        nfc

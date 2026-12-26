@@ -1,0 +1,21 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+// The EEPROM settings of the PN544, for external/libnfc-nxp in the NFC app
+cc_library_shared {
+    name: "nfc.msm8974",
+    relative_install_path: "hw",
+    srcs: ["nfc_hw.c"],
+    header_libs: ["libhardware_headers"],
+    shared_libs: [
+        "libcutils",
+        "liblog",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+    ],
+}

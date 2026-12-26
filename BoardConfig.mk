@@ -22,6 +22,9 @@ TARGET_KERNEL_CONFIG := \
     pantech-msm8974.config \
     ef56.config
 
+# NFC: the clock and the hardware setup of the PN544
+TARGET_HAS_NFC_CUSTOM_CONFIG := true
+
 # OTA
 TARGET_OTA_ASSERT_DEVICE := ef56s,ef56
 
@@ -32,3 +35,5 @@ BOARD_USERDATAIMAGE_PARTITION_SIZE := 12019285504
 TARGET_SYSTEM_PROP += $(DEVICE_PATH)/system.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
+# SELinux
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

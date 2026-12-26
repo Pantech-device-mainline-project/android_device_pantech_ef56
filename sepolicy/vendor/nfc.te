@@ -1,0 +1,2 @@
+# The NFC app drives the PN544 itself
+allow nfc nfc_device:chr_file rw_file_perms;
