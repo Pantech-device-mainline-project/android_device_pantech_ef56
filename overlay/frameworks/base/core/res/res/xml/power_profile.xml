@@ -18,7 +18,7 @@
         <value>1574400</value>
         <value>1728000</value>
         <value>1958400</value>
-        <value>2150400</value>
+        <value>2265600</value>
     </array>
     <array name="cpu.core_power.cluster0">
         <value>72</value>
@@ -48,7 +48,7 @@
     <item name="radio.on">9</item>
     <item name="radio.scanning">66</item>
     <item name="radio.active">170</item>
-    <item name="battery.capacity">3200</item>
+    <item name="battery.capacity">3150</item>
     <item name="dsp.audio">10</item>
     <item name="dsp.video">50</item>
     <array name="wifi.batchedscan">
