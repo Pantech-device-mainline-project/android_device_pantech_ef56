@@ -1,3 +1,6 @@
+# NFC: the PN544 in place of the PN547
+ro.hardware.nfc_nci=pn544
+
 # The sensor daemon takes few clients: leave out the gestures nobody uses
 ro.qti.sensors.amd=false
 ro.qti.sensors.cmc=false

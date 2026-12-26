@@ -4,18 +4,22 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-// The EEPROM settings of the PN544, for external/libnfc-nxp in the NFC app
+// The PN544 as an NCI controller, picked by ro.hardware.nfc_nci
 cc_library_shared {
-    name: "nfc.msm8974",
+    name: "nfc_nci.pn544",
     relative_install_path: "hw",
-    srcs: ["nfc_hw.c"],
-    header_libs: ["libhardware_headers"],
-    shared_libs: [
-        "libcutils",
-        "liblog",
+    vendor: true,
+    srcs: [
+        "hci.cpp",
+        "link.cpp",
+        "nci.cpp",
+        "nfc_nci.cpp",
     ],
+    header_libs: ["libhardware_headers"],
+    shared_libs: ["liblog"],
     cflags: [
         "-Wall",
+        "-Wextra",
         "-Werror",
     ],
 }

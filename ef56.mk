@@ -28,14 +28,12 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.lights-service.ef56
 
-# NFC: the PN544, driven by the NFC app itself through libnfc-nxp in place of
-# the NCI stack of the PN547. Its firmware is left alone.
+# NFC: the PN544 speaks no NCI, its HAL does for it
 PRODUCT_PACKAGES += \
-    Nfc \
-    nfc.msm8974
+    nfc_nci.pn544
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/permissions/android.hardware.nfc.nohce.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.nfc.nohce.xml \
+    $(LOCAL_PATH)/configs/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     $(LOCAL_PATH)/rootdir/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc
 
 # Inherit from msm8974-common
