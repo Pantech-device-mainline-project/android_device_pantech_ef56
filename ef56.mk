@@ -15,6 +15,11 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.lineage.build.vendor_security_patch=2016-09-01
 
+# Camera: the rear IMX135 and the calibration in its ROHM EEPROM
+PRODUCT_PACKAGES += \
+    libmmcamera_imx135 \
+    libmmcamera_rohm_eeprom
+
 # Keylayouts
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Atmel_maXTouch_Touchscreen.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Atmel_maXTouch_Touchscreen.kl

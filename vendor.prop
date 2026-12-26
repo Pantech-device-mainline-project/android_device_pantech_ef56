@@ -1,0 +1,12 @@
+# The sensor daemon takes few clients: leave out the gestures nobody uses
+ro.qti.sensors.amd=false
+ro.qti.sensors.cmc=false
+ro.qti.sensors.facing=false
+ro.qti.sensors.gtap=false
+ro.qti.sensors.pam=false
+ro.qti.sensors.pick_up=false
+ro.qti.sensors.rmd=false
+ro.qti.sensors.tap=false
+ro.qti.sensors.tilt=false
+ro.qti.sensors.vmd=false
+ro.qti.sdk.sensors.gestures=false
