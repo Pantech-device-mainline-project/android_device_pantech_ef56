@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+     Copyright (C) 2026 The LineageOS Project
+
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!--
+     Added to audio.msm8974.xml: the phone has no top microphone (ADC4). The
+     bottom one (ADC3) takes its place, and calls get the processing for one
+     microphone.
+-->
+<audiohal>
+    <mixer card="0"/>
+
+    <device name="global">
+        <path name="voice_in_en">
+            <ctl name="SLIM TX8 MUX" val="DEC4"/>
+            <ctl name="DEC3 MUX" val="ZERO"/>
+        </path>
+        <path name="voip_in_en">
+            <ctl name="SLIM TX8 MUX" val="DEC4"/>
+            <ctl name="DEC3 MUX" val="ZERO"/>
+        </path>
+    </device>
+
+    <device name="back mic">
+        <path name="on">
+            <ctl name="SLIM TX8 MUX" val="DEC4"/>
+            <ctl name="DEC3 MUX" val="ZERO"/>
+        </path>
+    </device>
+
+    <stream name="global" type="hw" dir="out">
+        <set name="voice acdb earpiece" val="7,4"/>
+        <set name="voice acdb speaker" val="14,11"/>
+
+        <usecase name="call mics">
+            <case name="handset">
+                <ctl name="SLIM TX7 MUX" val="DEC4"/>
+                <ctl name="DEC4 MUX" val="ADC3"/>
+            </case>
+            <case name="speaker">
+                <ctl name="SLIM TX7 MUX" val="DEC4"/>
+                <ctl name="DEC4 MUX" val="ADC3"/>
+            </case>
+            <case name="off">
+                <ctl name="SLIM TX7 MUX" val="DEC4"/>
+                <ctl name="DEC4 MUX" val="ADC3"/>
+            </case>
+        </usecase>
+    </stream>
+</audiohal>

@@ -15,6 +15,10 @@ DEVICE_PACKAGE_OVERLAYS += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.lineage.build.vendor_security_patch=2016-09-01
 
+# Audio: one microphone, set over the common mixer paths
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/audio/audio.ef56.extra.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio.ef56.extra.xml
+
 # Camera: the rear IMX135 and the calibration in its ROHM EEPROM
 PRODUCT_PACKAGES += \
     libmmcamera_imx135 \
