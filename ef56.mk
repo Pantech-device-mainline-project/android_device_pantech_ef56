@@ -36,5 +36,15 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     $(LOCAL_PATH)/rootdir/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc
 
+# Touchscreen: the configuration the mXT540S keeps in its NVRAM, and those
+# of the glove and pen modes
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/touch/maxtouch-mode1.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch-mode1.cfg \
+    $(LOCAL_PATH)/touch/maxtouch-mode2-text.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch-mode2-text.cfg \
+    $(LOCAL_PATH)/touch/maxtouch-mode2.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch-mode2.cfg \
+    $(LOCAL_PATH)/touch/maxtouch-mode3-text.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch-mode3-text.cfg \
+    $(LOCAL_PATH)/touch/maxtouch-mode3.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch-mode3.cfg \
+    $(LOCAL_PATH)/touch/maxtouch.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/maxtouch.cfg
+
 # Inherit from msm8974-common
 $(call inherit-product, device/pantech/msm8974-common/msm8974.mk)
