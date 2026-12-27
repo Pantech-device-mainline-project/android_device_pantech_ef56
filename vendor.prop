@@ -16,3 +16,6 @@ ro.qti.sdk.sensors.gestures=false
 
 # Vibrator: 20 ms, the default of a click, was too weak
 ro.vendor.vibrator.click_ms=40
+
+# Touch: a pen like any other, switched on in the pen settings
+ro.vendor.touch.pen=switch

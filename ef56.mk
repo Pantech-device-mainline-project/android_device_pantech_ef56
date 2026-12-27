@@ -36,6 +36,14 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/libnfc-nci.conf:$(TARGET_COPY_OUT_VENDOR)/etc/libnfc-nci.conf \
     $(LOCAL_PATH)/rootdir/ueventd.rc:$(TARGET_COPY_OUT_ODM)/etc/ueventd.rc
 
+# Touch: high sensitivity and the pen mode, switched on in the display
+# settings
+PRODUCT_PACKAGES += \
+    PenMode \
+    vendor.lineage.touch@1.0-service.pantech
+PRODUCT_SOONG_NAMESPACES += \
+    $(LOCAL_PATH)/PenMode
+
 # Touchscreen: the configuration the mXT540S keeps in its NVRAM, and those
 # of the glove and pen modes
 PRODUCT_COPY_FILES += \
