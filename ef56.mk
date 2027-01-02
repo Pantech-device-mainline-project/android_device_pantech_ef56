@@ -24,10 +24,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_imx135 \
     libmmcamera_rohm_eeprom
 
-# Camera: the IMX135 records no 4K
-PRODUCT_COPY_FILES += \
-    device/pantech/msm8974-common/configs/media_profiles_fhd_V1_0.xml:$(TARGET_COPY_OUT_ODM)/etc/media_profiles_V1_0.xml
-
 # Keylayouts
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/keylayout/Atmel_maXTouch_Touchscreen.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Atmel_maXTouch_Touchscreen.kl
